@@ -58,7 +58,7 @@ enum SuperResolutionShader {
 
   /// Compute variants are offered on Windows, Linux, and Android.
   static bool get selectable =>
-      Platform.isWindows || Platform.isLinux || Platform.isAndroid;
+      Platform.isWindows || Platform.isLinux || Platform.isAndroid || Platform.isOhos;
 
   static SuperResolutionShader fromStorageValue(int value) {
     if (!selectable) {

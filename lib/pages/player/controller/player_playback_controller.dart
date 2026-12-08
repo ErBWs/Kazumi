@@ -493,12 +493,12 @@ abstract class _PlayerPlaybackController with Store {
               GStorage.getSetting(SettingsKeys.superResolutionShader)) ==
           SuperResolutionShader.compute;
       final efficiencyShaders = useCompute
-          ? (Platform.isAndroid
+          ? (Platform.isAndroid || Platform.isOhos
               ? mpvAnime4KShadersLiteComputeMobile
               : mpvAnime4KShadersLiteCompute)
           : mpvAnime4KShadersLite;
       final qualityShaders = useCompute
-          ? (Platform.isAndroid
+          ? (Platform.isAndroid || Platform.isOhos
               ? mpvAnime4KShadersComputeMobile
               : mpvAnime4KShadersCompute)
           : mpvAnime4KShaders;
