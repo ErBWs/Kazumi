@@ -15,9 +15,9 @@ ohos (HarmonyOS NEXT) 版本。该分支仅考虑 ohos 平台的适配，若使�
 
 ## 支持情况
 
-- 目标 API 版本：26.0.0(26)
+- 目标 API 版本：26.0.1
 - 兼容 API 版本：6.0.0(20)
-- Flutter 版本：3.41.10-ohos
+- Flutter 版本：3.47.9-ohos
 
 ## 功能适配情况
 

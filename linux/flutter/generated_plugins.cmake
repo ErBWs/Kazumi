@@ -7,10 +7,10 @@ list(APPEND FLUTTER_PLUGIN_LIST
   dynamic_color
   file_selector_linux
   flutter_volume_controller
+  media_kit_video
   screen_retriever_linux
   tray_manager
   url_launcher_linux
-  media_kit_video
   webkit_webview
   window_manager
 )
