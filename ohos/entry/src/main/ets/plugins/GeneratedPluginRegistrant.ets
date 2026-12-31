@@ -1,17 +1,17 @@
 import { FlutterEngine, Log } from '@ohos/flutter_ohos';
-import UrlLauncherPlugin from 'url_launcher_ohos';
-import ScreenBrightnessOhosPlugin from 'screen_brightness_ohos';
-import SaverGalleryPlugin from 'saver_gallery';
-import PathProviderPlugin from 'path_provider_ohos';
-import MediaKitVideoPlugin from 'media_kit_video';
-import WakelockPlugin from 'wakelock_plus_ohos';
-import ImagePickerPlugin from 'image_picker_ohos';
-import FlutterVolumeControllerPlugin from 'flutter_volume_controller';
-import InAppWebViewFlutterPlugin from 'flutter_inappwebview_ohos';
-import ConnectivityPlugin from 'connectivity_plus';
+import AppLinksPlugin from 'app_links';
 import AudioSessionPlugin from 'audio_session';
 import AudioServicePlugin from 'audio_service';
-import AppLinksPlugin from 'app_links';
+import ConnectivityPlugin from 'connectivity_plus';
+import InAppWebViewFlutterPlugin from 'flutter_inappwebview_ohos';
+import FlutterVolumeControllerPlugin from 'flutter_volume_controller';
+import ImagePickerPlugin from 'image_picker_ohos';
+import PathProviderPlugin from 'path_provider_ohos';
+import SaverGalleryPlugin from 'saver_gallery';
+import ScreenBrightnessOhosPlugin from 'screen_brightness_ohos';
+import UrlLauncherPlugin from 'url_launcher_ohos';
+import WakelockPlugin from 'wakelock_plus_ohos';
+import MediaKitVideoPlugin from 'media_kit_video';
 
 /**
  * Generated file. Do not edit.
@@ -25,19 +25,19 @@ export class GeneratedPluginRegistrant {
 
   static registerWith(flutterEngine: FlutterEngine) {
     try {
-      flutterEngine.getPlugins()?.add(new UrlLauncherPlugin());
-      flutterEngine.getPlugins()?.add(new ScreenBrightnessOhosPlugin());
-      flutterEngine.getPlugins()?.add(new SaverGalleryPlugin());
-      flutterEngine.getPlugins()?.add(new PathProviderPlugin());
-      flutterEngine.getPlugins()?.add(new MediaKitVideoPlugin());
-      flutterEngine.getPlugins()?.add(new WakelockPlugin());
-      flutterEngine.getPlugins()?.add(new ImagePickerPlugin());
-      flutterEngine.getPlugins()?.add(new FlutterVolumeControllerPlugin());
-      flutterEngine.getPlugins()?.add(new InAppWebViewFlutterPlugin());
-      flutterEngine.getPlugins()?.add(new ConnectivityPlugin());
+      flutterEngine.getPlugins()?.add(new AppLinksPlugin());
       flutterEngine.getPlugins()?.add(new AudioSessionPlugin());
       flutterEngine.getPlugins()?.add(new AudioServicePlugin());
-      flutterEngine.getPlugins()?.add(new AppLinksPlugin());
+      flutterEngine.getPlugins()?.add(new ConnectivityPlugin());
+      flutterEngine.getPlugins()?.add(new InAppWebViewFlutterPlugin());
+      flutterEngine.getPlugins()?.add(new FlutterVolumeControllerPlugin());
+      flutterEngine.getPlugins()?.add(new ImagePickerPlugin());
+      flutterEngine.getPlugins()?.add(new PathProviderPlugin());
+      flutterEngine.getPlugins()?.add(new SaverGalleryPlugin());
+      flutterEngine.getPlugins()?.add(new ScreenBrightnessOhosPlugin());
+      flutterEngine.getPlugins()?.add(new UrlLauncherPlugin());
+      flutterEngine.getPlugins()?.add(new WakelockPlugin());
+      flutterEngine.getPlugins()?.add(new MediaKitVideoPlugin());
     } catch (e) {
       Log.e(
         TAG,
