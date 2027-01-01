@@ -461,7 +461,7 @@ packages:
       path: "."
       ref: "br_v10.3.8_file_picker"
       resolved-ref: "33d57cb919b4e18bfbd562aed2b474927809a535"
-      url: "https://gitcode.com/hellozeronick/fluttertpc_file_picker.git"
+      url: "https://atomgit.com/hellozeronick/fluttertpc_file_picker.git"
     source: git
     version: "10.3.8"
   file_selector_linux:

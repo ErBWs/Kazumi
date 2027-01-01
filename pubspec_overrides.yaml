@@ -60,5 +60,5 @@ dependency_overrides:
       path: app_links
   file_picker:
     git:
-      url: https://gitcode.com/hellozeronick/fluttertpc_file_picker.git
+      url: https://atomgit.com/hellozeronick/fluttertpc_file_picker.git
       ref: br_v10.3.8_file_picker
