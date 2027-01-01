@@ -8,6 +8,7 @@ import WakelockPlugin from 'wakelock_plus_ohos';
 import ImagePickerPlugin from 'image_picker_ohos';
 import FlutterVolumeControllerPlugin from 'flutter_volume_controller';
 import InAppWebViewFlutterPlugin from 'flutter_inappwebview_ohos';
+import FilePickerPlugin from 'file_picker';
 import ConnectivityPlugin from 'connectivity_plus';
 import AudioSessionPlugin from 'audio_session';
 import AudioServicePlugin from 'audio_service';
@@ -34,6 +35,7 @@ export class GeneratedPluginRegistrant {
       flutterEngine.getPlugins()?.add(new ImagePickerPlugin());
       flutterEngine.getPlugins()?.add(new FlutterVolumeControllerPlugin());
       flutterEngine.getPlugins()?.add(new InAppWebViewFlutterPlugin());
+      flutterEngine.getPlugins()?.add(new FilePickerPlugin());
       flutterEngine.getPlugins()?.add(new ConnectivityPlugin());
       flutterEngine.getPlugins()?.add(new AudioSessionPlugin());
       flutterEngine.getPlugins()?.add(new AudioServicePlugin());

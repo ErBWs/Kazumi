@@ -58,3 +58,7 @@ dependency_overrides:
       url: https://atomgit.com/CPF-Flutter/fluttertpc_app_links.git
       ref: br_7.2.2_ohos_dev
       path: app_links
+  file_picker:
+    git:
+      url: https://gitcode.com/hellozeronick/fluttertpc_file_picker.git
+      ref: br_v10.3.8_file_picker
