@@ -458,11 +458,12 @@ packages:
   file_picker:
     dependency: "direct main"
     description:
-      name: file_picker
-      sha256: "57d9a1dd5063f85fa3107fb42d1faffda52fdc948cefd5fe5ea85267a5fc7343"
-      url: "https://pub.dev"
-    source: hosted
-    version: "10.3.10"
+      path: "."
+      ref: "br_v10.3.8_file_picker"
+      resolved-ref: "33d57cb919b4e18bfbd562aed2b474927809a535"
+      url: "https://gitcode.com/hellozeronick/fluttertpc_file_picker.git"
+    source: git
+    version: "10.3.8"
   file_selector_linux:
     dependency: transitive
     description:

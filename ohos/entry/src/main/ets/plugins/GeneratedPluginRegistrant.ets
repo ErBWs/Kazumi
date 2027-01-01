@@ -12,6 +12,7 @@ import ScreenBrightnessOhosPlugin from 'screen_brightness_ohos';
 import UrlLauncherPlugin from 'url_launcher_ohos';
 import WakelockPlugin from 'wakelock_plus_ohos';
 import MediaKitVideoPlugin from 'media_kit_video';
+import FilePickerPlugin from 'file_picker';
 
 /**
  * Generated file. Do not edit.
@@ -38,6 +39,7 @@ export class GeneratedPluginRegistrant {
       flutterEngine.getPlugins()?.add(new UrlLauncherPlugin());
       flutterEngine.getPlugins()?.add(new WakelockPlugin());
       flutterEngine.getPlugins()?.add(new MediaKitVideoPlugin());
+      flutterEngine.getPlugins()?.add(new FilePickerPlugin());
     } catch (e) {
       Log.e(
         TAG,
