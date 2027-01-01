@@ -22,7 +22,7 @@ on:
         default: false
 
 env:
-  FLUTTER_VERSION: 3.47.9+ohos-1.0.0-beta
+  FLUTTER_VERSION: 3.50.0+ohos-0.0.1-pre
   DANDANAPI_APPID: ${{ secrets.DANDANAPI_APPID }}
   DANDANAPI_KEY: ${{ secrets.DANDANAPI_KEY }}
   KAZUMI_APPID: ${{ secrets.KAZUMI_APPID }}
@@ -73,7 +73,6 @@ jobs:
           --dart-define=DANDANAPI_KEY=$DANDANAPI_KEY
           --dart-define=KAZUMI_APPID=$KAZUMI_APPID
           --dart-define=KAZUMI_KEY=$KAZUMI_KEY
-          --dart-define=KAZUMI_VERSION=${{ env.tag }}
         shell: bash
       - name: Package ohos build output
         run: cp ./ohos/entry/build/default/outputs/default/entry-default-unsigned.hap Kazumi_ohos_${{ env.tag }}_unsigned.hap
